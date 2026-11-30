@@ -1,11 +1,11 @@
-# Maple Wiki
+# Maple Content
 
-Home of the Maple Wiki
+Home of the Maple Wiki and the translations used across Maple.
 
 ## License
 
 Unless otherwise stated, original wiki text is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
-By contributing original text, you also grant the Maple team non-exclusive, royalty-free permission to edit, translate, and publish it on the official Maple website, including in connection with paid products and services. You retain ownership of your contributions.
+By contributing text or translations, you also grant the Maple team non-exclusive, royalty-free permission to use, edit, translate, publish, and distribute your contribution as part of Maple's official website, software, and services, including paid offerings. You retain ownership of your original contributions.
 
-The wiki's text license does not grant permission to reuse artwork, other media, or third-party material. Follow the license provided with the work, or ask its rights holder for permission.
+Artwork, screenshots, and other media are outside the scope of the text license. To reuse them or any third-party material, follow the terms provided with the work or ask the rights holder for permission.
