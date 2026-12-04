@@ -4,4 +4,4 @@ description: This test article shows what happens when a wiki update reaches the
 notices: [stub]
 ---
 
-Kaede hung a **red** sign on the workshop door.
+Kaede hung a **blue** sign on the workshop door.
