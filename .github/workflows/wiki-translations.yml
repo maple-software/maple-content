@@ -1,0 +1,64 @@
+name: Mark outdated wiki translations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'wiki/en.md'
+      - 'wiki/**/en.md'
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  mark-translations:
+    if: ${{ !github.event.created && !github.event.deleted }}
+    runs-on: ubuntu-latest
+    env:
+      BEFORE: ${{ github.event.before }}
+      AFTER: ${{ github.event.after }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Check for the PR's skip label
+        id: exemption
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commits=$(git rev-list --first-parent "$BEFORE..$AFTER")
+          for commit in $commits; do
+            exempt=$(gh api "repos/$GITHUB_REPOSITORY/commits/$commit/pulls" --jq '
+              any(.[]; .merged_at != null and .base.ref == "main"
+                and any(.labels[]; .name == "skip-translation-check"))')
+            if [[ "$exempt" != true ]]; then
+              exit 0
+            fi
+          done
+          echo "skip=true" >> "$GITHUB_OUTPUT"
+
+      - name: Install YAML support
+        if: steps.exemption.outputs.skip != 'true'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/wiki-python"
+          "$RUNNER_TEMP/wiki-python/bin/pip" install --disable-pip-version-check ruamel.yaml==0.18.16
+
+      - name: Flag translations and push the changes
+        if: steps.exemption.outputs.skip != 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git switch --detach FETCH_HEAD
+            git merge-base --is-ancestor "$AFTER" HEAD || exit 0
+            "$RUNNER_TEMP/wiki-python/bin/python" .github/scripts/mark_wiki_translations.py "$BEFORE" "$AFTER"
+            if git diff --quiet -- wiki; then exit 0; fi
+
+            git commit --only -m "Mark wiki translations outdated after ${AFTER:0:8}" -- wiki
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+          done
+          exit 1
