@@ -1,0 +1,23 @@
+name: Wiki checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  wiki:
+    name: Validate wiki
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r .github/scripts/wiki-requirements.txt
+      - run: python .github/scripts/check_wiki.py wiki --changed-since HEAD^1
