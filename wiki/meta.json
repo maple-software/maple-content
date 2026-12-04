@@ -1,0 +1,17 @@
+{
+  "getting-started": {
+    "icon": "rocket"
+  },
+  "help": {
+    "icon": "life-ring"
+  },
+  "maple-for-osu-stable": {
+    "icon": "gamepad"
+  },
+  "legal": {
+    "icon": "scale-balanced"
+  },
+  "debug": {
+    "hidden": true
+  }
+}
