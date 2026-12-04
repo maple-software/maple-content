@@ -2,6 +2,10 @@
 
 Home of the Maple Wiki and the translations used across Maple.
 
+## Contributing
+
+Want to improve the wiki or translate the Maple website? See our [contribution guide](CONTRIBUTING.md) to get started.
+
 ## License
 
 Unless otherwise stated, original wiki articles, interface strings, and translations of both are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
