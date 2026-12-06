@@ -1,0 +1,19 @@
+{
+  "home.title": "{0} Wiki",
+  "home.description": "Welcome to the Maple Wiki, a knowledge base covering Maple's products, features, and services.",
+
+  "search.placeholder": "Search wiki articles",
+  "search.results": "Search results",
+  "search.all_topics": "All topics",
+  "search.no_results": "No articles matched \"{0}\".",
+
+  "navigation.browse": "Browse the wiki",
+  "navigation.on_this_page": "On this page",
+  "github.show": "Show on GitHub",
+
+  "notice.missing_translation": "This page hasn't been translated into the selected language ({0}) yet. You're reading the English version.",
+  "notice.outdated_translation": "This translation may be out of date. See the {0}English version{1} for the latest information.",
+  "notice.legal": "Translations of this document are provided for convenience. Only the {0}Russian original{1} is legally binding.",
+  "notice.incomplete_or_outdated": "This article is incomplete or out of date. If you can, please help update it.",
+  "notice.stub": "This article is a stub. You can help expand it."
+}
