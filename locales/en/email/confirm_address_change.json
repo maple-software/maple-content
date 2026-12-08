@@ -1,0 +1,9 @@
+{
+  "subject": "Verify your new email address · Maple",
+  "preheader": "Confirm the new email address for your Maple account.",
+  "heading": "Verify your new email address",
+  "body": "Confirm this email address to use it for your Maple account.",
+  "action": "Verify my new email",
+  "reason": "You received this email because someone asked to use this address for a Maple account.",
+  "ignore": "If that wasn't you, you can ignore this email."
+}

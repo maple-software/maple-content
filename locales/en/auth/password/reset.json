@@ -1,0 +1,25 @@
+{
+  "title": "Reset password",
+  "heading": "Reset your password",
+  "description": "Choose a new password for your account.",
+  "new_password": "New password",
+  "confirm_new_password": "Confirm new password",
+  "submit": "Reset password",
+
+  "forgot.title": "Forgot password?",
+  "forgot.description": "Enter your email to request a password reset link.",
+  "forgot.email_address": "Email",
+  "forgot.submit": "Send reset link",
+  "forgot.remembered": "Remembered it?",
+  "forgot.login": "Log in",
+
+  "sent.title": "Check your inbox",
+  "sent.description": "If that email belongs to a confirmed account, you'll receive a password reset link. Check your spam folder if it doesn't arrive in a few minutes.",
+  "sent.still_stuck": "Still stuck?",
+  "sent.request_another": "Request another reset link",
+  "sent.all_set": "All set?",
+  "sent.back_to_login": "Back to login",
+
+  "success.signed_in": "Password updated.",
+  "success.signed_out": "Password updated. You can log in with your new password."
+}

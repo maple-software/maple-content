@@ -1,0 +1,30 @@
+{
+  "required.username": "Enter your username.",
+  "required.email": "Enter your email address.",
+  "required.password": "Enter your password.",
+  "required.confirm_password": "Confirm your password.",
+  "required.code": "Enter your code.",
+
+  "format.email": "Enter a valid email address.",
+  "format.username_length": "Your username must be between {2} and {1} characters long.",
+  "format.password_length": "Your password must be between {2} and {1} characters long.",
+  "format.password_match": "The password and confirmation password do not match.",
+  "format.authenticator": "Enter the 6-digit code from your authenticator app.",
+  "format.username_characters": "Username contains invalid characters.",
+  "format.username_trim": "Username may not start or end with whitespace.",
+  "format.username_spaces": "Username must not contain consecutive whitespace.",
+
+  "identity.failed": "Something went wrong. Please try again.",
+  "identity.concurrency": "The account was updated during this request. Please try again.",
+  "identity.invalid_token": "This link is invalid or has expired. Please request a new one.",
+  "identity.invalid_username": "Username '{0}' contains invalid characters.",
+  "identity.invalid_email": "Email '{0}' is invalid.",
+  "identity.duplicate_username": "Username '{0}' is already taken.",
+  "identity.duplicate_email": "Email '{0}' is already taken.",
+  "identity.password_length": "The password must be at least {0} characters long.",
+  "identity.password_unique": "The password must contain at least {0} distinct characters.",
+  "identity.password_symbol": "The password must contain a non-alphanumeric character.",
+  "identity.password_digit": "The password must contain a digit (0–9).",
+  "identity.password_lower": "The password must contain a lowercase letter (a–z).",
+  "identity.password_upper": "The password must contain an uppercase letter (A–Z)."
+}
