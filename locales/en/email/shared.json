@@ -1,0 +1,9 @@
+{
+  "greeting": "Hi, {0}!",
+  "expires": "This link expires in {0}.",
+  "fallback": "Button not working? Copy and paste this link into your browser.",
+  "sign_off": "Lots of love, the Maple team",
+  "website": "Website",
+  "discord": "Discord",
+  "help_center": "Help center"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Welcome back!",
+  "description": "Please log in to continue.",
+  "username": "Username",
+  "password": "Password",
+  "remember": "Remember me",
+  "forgot_password": "Forgot password?",
+  "submit": "Log in",
+  "no_account": "Don't have an account?",
+  "register": "Register",
+  "missing_email": "Missing your confirmation email?",
+  "resend_email": "Resend it",
+
+  "two_factor.title": "One more thing...",
+  "two_factor.description": "Enter the 6-digit code from your authenticator app.",
+  "two_factor.code": "Authenticator code",
+  "two_factor.remember": "Remember this machine",
+  "two_factor.submit": "Verify & log in",
+  "two_factor.no_app": "Can't access your app?",
+  "two_factor.use_recovery": "Use a recovery code instead",
+
+  "recovery.title": "Use a recovery code",
+  "recovery.description": "This sign-in won't be remembered. You'll need your authenticator app or another recovery code next time.",
+  "recovery.code": "Recovery code",
+  "recovery.no_code": "No recovery code handy?",
+  "recovery.use_app": "Use your authenticator app instead",
+
+  "error.unconfirmed": "You haven't confirmed your email yet",
+  "error.locked": "Your account is temporarily locked. Please try again later.",
+  "error.not_allowed": "Cannot sign in user",
+  "error.credentials": "Incorrect username or password",
+  "error.expired": "Your sign-in session has expired. Please log in again.",
+  "error.authenticator": "Invalid authenticator code.",
+  "error.recovery": "Invalid recovery code entered."
+}
