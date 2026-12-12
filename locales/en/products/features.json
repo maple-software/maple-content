@@ -1,0 +1,9 @@
+{
+  "osu.relax.description": "Maple handles the tapping, you handle the aim. Save your stamina for the beatmaps that actually matter.",
+  "osu.tap_assist.description": "Intercepts and adjust early inputs. Say goodbye to overstreaming 222 BPM.",
+  "osu.aim_assist.description": "Subtle magnetic guidance for your cursor. Finally hit those cross-screen jumps without breaking a sweat.",
+  "osu.auto_bots.description": "Hands off the wheel. Let Maple take full control of the game while you grab a drink.",
+  "osu.replay_bot.description": "Why play when you can press play? Pick a replay and let Maple recreate it in-game.",
+  "osu.replay_editor.description": "Fix that tragic 1-miss choke. Tweak your aim, timing, and pathing frame-by-frame to craft the perfect score.",
+  "osu.visuals.description": "What you see isn't what they see. Fully stream-proof Approach Rate changing, Flashlight and Hidden removal, and TaikoMania."
+}
