@@ -63,7 +63,18 @@ Keep embedded images inside `wiki/`. Maple serves PNG, JPEG, WebP, GIF, and SVG 
 
 ### Editing the wiki home
 
-The wiki home has a special layout. In `wiki/en.md` and its translations, each `#` heading starts a card. The next paragraph is its description, and any remaining content before the next card goes below the divider. The heading can be plain text or a link.
+In `wiki/en.md` and its translations, each `#` heading starts a card. The heading can be plain text or a link. Follow it with a description paragraph. The rest of the card appears beside the description on wide screens and below it on phones.
+
+To show article links as buttons, use an unordered list with one link per item. Keep any explanation in a separate paragraph. Lists that mix links and text render as ordinary lists.
+
+```markdown
+# [Getting started](/wiki/getting-started)
+
+Set up your account and download Maple.
+
+- [Registration](/wiki/getting-started/registration)
+- [Installation](/wiki/getting-started/installation)
+```
 
 ## Translating
 
