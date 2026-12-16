@@ -55,7 +55,7 @@ For example, when editing `wiki/getting-started/installation/en.md`:
 | A heading on this page | `[First launch](#first-launch)` |
 | An image beside this file | `![Installer window](installer.png)` |
 | An image shared by several articles | `![Kaede at the construction site](/wiki/shared/kaede-construction.png)` |
-| A Maple website page outside the wiki | `[Store](/Members/Store)` |
+| A Maple website page outside the wiki | `[Store](/profile/store)` |
 
 Relative paths start in the folder containing the Markdown file. From the parent `wiki/getting-started/en.md`, `[Installation](installation)` goes down into the child article. From Installation, `../registration` goes up one folder and across to its sibling.
 
