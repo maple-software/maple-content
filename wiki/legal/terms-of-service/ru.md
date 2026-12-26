@@ -2,6 +2,7 @@
 title: Пользовательское соглашение Maple
 description: Условия использования сайта и программного обеспечения Maple, покупки подписок, компенсации за простой и возврата денег.
 notices: [legal]
+outdated_translation: true
 ---
 
 Дата вступления в силу — 26 декабря 2026 г. [История изменений](https://github.com/maple-software/maple-content/commits/main/wiki/legal/terms-of-service/ru.md)

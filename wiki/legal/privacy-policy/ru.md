@@ -2,6 +2,7 @@
 title: Политика конфиденциальности Maple
 description: Какие данные использует Maple, кому они доступны и как воспользоваться своими правами.
 notices: [legal]
+outdated_translation: true
 ---
 
 Дата вступления в силу — 26 декабря 2026 г. [История изменений](https://github.com/maple-software/maple-content/commits/main/wiki/legal/privacy-policy/ru.md)
