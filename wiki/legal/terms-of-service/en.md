@@ -4,7 +4,7 @@ description: Terms for using the Maple website and software, buying subscription
 notices: [legal]
 ---
 
-Effective December 26, 2026. [Revision history](https://github.com/maple-software/maple-content/commits/main/wiki/legal/terms-of-service/en.md)
+Effective date — 26th December, 2026. [View history](https://github.com/maple-software/maple-content/commits/main/wiki/legal/terms-of-service/en.md)
 
 {legal_name}, an individual entrepreneur (the **licensor**), operates the Maple website and licenses Maple software. The licensor's registration and contact details are available under [Business information](/wiki/legal/business-information).
 
