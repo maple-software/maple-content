@@ -4,7 +4,7 @@ description: What data Maple uses, who can access it and how to exercise your ri
 notices: [legal]
 ---
 
-Effective December 26, 2026. [Revision history](https://github.com/maple-software/maple-content/commits/main/wiki/legal/privacy-policy/en.md)
+Effective date — 26th December, 2026. [View history](https://github.com/maple-software/maple-content/commits/main/wiki/legal/privacy-policy/en.md)
 
 ## 1. General provisions
 
