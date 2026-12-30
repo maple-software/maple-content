@@ -1,0 +1,30 @@
+{
+  "required.username": "Insira seu nome de usuário.",
+  "required.email": "Insira seu e-mail.",
+  "required.password": "Insira sua senha.",
+  "required.confirm_password": "Confirme sua senha.",
+  "required.code": "Insira seu código.",
+
+  "format.email": "Insira um e-mail válido.",
+  "format.username_length": "Seu nome de usuário deve ter entre {2} e {1} caracteres.",
+  "format.password_length": "Sua senha deve ter entre {2} e {1} caracteres.",
+  "format.password_match": "A senha e a confirmação da senha não coincidem.",
+  "format.authenticator": "Insira o código de 6 dígitos do seu aplicativo de autenticação.",
+  "format.username_characters": "O nome de usuário contém caracteres inválidos.",
+  "format.username_trim": "O nome de usuário não pode começar ou terminar com espaços em branco.",
+  "format.username_spaces": "O nome de usuário não pode conter espaços em branco consecutivos.",
+
+  "identity.failed": "Algo deu errado. Por favor, tente novamente.",
+  "identity.concurrency": "A conta foi atualizada durante esta solicitação. Por favor, tente novamente.",
+  "identity.invalid_token": "Este link é inválido ou expirou. Por favor, solicite um novo.",
+  "identity.invalid_username": "O nome de usuário '{0}' contém caracteres inválidos.",
+  "identity.invalid_email": "O e-mail '{0}' é inválido.",
+  "identity.duplicate_username": "O nome de usuário '{0}' já está em uso.",
+  "identity.duplicate_email": "O e-mail '{0}' já está em uso.",
+  "identity.password_length": "A senha deve ter pelo menos {0} caracteres.",
+  "identity.password_unique": "A senha deve conter pelo menos {0} caracteres distintos.",
+  "identity.password_symbol": "A senha deve conter um caractere não alfanumérico.",
+  "identity.password_digit": "A senha deve conter um dígito (0–9).",
+  "identity.password_lower": "A senha deve conter uma letra minúscula (a–z).",
+  "identity.password_upper": "A senha deve conter uma letra maiúscula (A–Z)."
+}
