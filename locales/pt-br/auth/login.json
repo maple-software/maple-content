@@ -1,0 +1,35 @@
+{
+  "title": "Bem-vindo de volta!",
+  "description": "Faça login para continuar.",
+  "username": "Nome de usuário",
+  "password": "Senha",
+  "remember": "Lembrar de mim",
+  "forgot_password": "Esqueceu a senha?",
+  "submit": "Entrar",
+  "no_account": "Não tem uma conta?",
+  "register": "Cadastrar-se",
+  "missing_email": "Não recebeu seu e-mail de confirmação?",
+  "resend_email": "Reenviar",
+
+  "two_factor.title": "Mais uma coisa…",
+  "two_factor.description": "Insira o código de 6 dígitos do seu aplicativo de autenticação.",
+  "two_factor.code": "Código de autenticação",
+  "two_factor.remember": "Lembrar deste dispositivo",
+  "two_factor.submit": "Verificar e entrar",
+  "two_factor.no_app": "Não consegue acessar seu aplicativo?",
+  "two_factor.use_recovery": "Use um código de recuperação em vez disso",
+
+  "recovery.title": "Use um código de recuperação",
+  "recovery.description": "Este login não será lembrado. Você precisará do seu aplicativo de autenticação ou de outro código de recuperação na próxima vez.",
+  "recovery.code": "Código de recuperação",
+  "recovery.no_code": "Não tem um código de recuperação à mão?",
+  "recovery.use_app": "Use seu aplicativo de autenticação em vez disso",
+
+  "error.unconfirmed": "Você ainda não confirmou seu e-mail",
+  "error.locked": "Sua conta está temporariamente bloqueada. Por favor, tente novamente mais tarde.",
+  "error.not_allowed": "Não é possível entrar nesta conta.",
+  "error.credentials": "Nome de usuário ou senha incorretos",
+  "error.expired": "Sua sessão de login expirou. Por favor, faça login novamente.",
+  "error.authenticator": "Código de autenticação inválido.",
+  "error.recovery": "Código de recuperação inválido."
+}
