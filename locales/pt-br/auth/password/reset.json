@@ -1,0 +1,25 @@
+{
+  "title": "Redefinir senha",
+  "heading": "Redefina sua senha",
+  "description": "Escolha uma nova senha para sua conta.",
+  "new_password": "Nova senha",
+  "confirm_new_password": "Confirmar nova senha",
+  "submit": "Redefinir senha",
+
+  "forgot.title": "Esqueceu a senha?",
+  "forgot.description": "Insira seu e-mail para solicitar um link de redefinição de senha.",
+  "forgot.email_address": "E-mail",
+  "forgot.submit": "Enviar link de redefinição",
+  "forgot.remembered": "Lembrou da senha?",
+  "forgot.login": "Entrar",
+
+  "sent.title": "Verifique sua caixa de entrada",
+  "sent.description": "Se esse e-mail pertence a uma conta confirmada, você receberá um link de redefinição de senha. Verifique sua pasta de spam ou lixo eletrônico se não chegar em alguns minutos.",
+  "sent.still_stuck": "Ainda não recebeu?",
+  "sent.request_another": "Solicitar outro link de redefinição",
+  "sent.all_set": "Tudo pronto?",
+  "sent.back_to_login": "Voltar para o login",
+
+  "success.signed_in": "Senha atualizada.",
+  "success.signed_out": "Senha atualizada. Você pode entrar com sua nova senha."
+}
