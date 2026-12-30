@@ -1,0 +1,9 @@
+{
+  "greeting": "Olá, {0}!",
+  "expires": "Este link expira em {0}.",
+  "fallback": "Botão não está funcionando? Copie e cole este link no seu navegador.",
+  "sign_off": "Com carinho, a equipe Maple",
+  "website": "Site",
+  "discord": "Discord",
+  "help_center": "Central de ajuda"
+}
